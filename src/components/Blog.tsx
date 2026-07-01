@@ -18,18 +18,11 @@ const blogTopics = [
   "Digital Forensics",
 ];
 
-const colors = [
-  "border-neon-cyan/30 hover:border-neon-cyan/60",
-  "border-neon-purple/30 hover:border-neon-purple/60",
-  "border-neon-green/30 hover:border-neon-green/60",
-  "border-neon-pink/30 hover:border-neon-pink/60",
-];
-
 export default function Blog() {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section className="py-24 px-4">
+    <section className="py-24 px-6 bg-slate-50">
       <div className="max-w-5xl mx-auto">
         <SectionHeading
           title="Blog"
@@ -40,16 +33,14 @@ export default function Blog() {
           {blogTopics.map((topic, i) => (
             <motion.div
               key={topic}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 15 }}
               animate={inView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.4, delay: i * 0.08 }}
-              className={`glass rounded-lg p-4 border ${
-                colors[i % colors.length]
-              } transition-all cursor-pointer group`}
+              transition={{ duration: 0.4, delay: i * 0.06 }}
+              className="bg-white rounded-lg p-4 shadow-sm hover:shadow-md transition-shadow duration-200 cursor-pointer group"
             >
               <div className="flex items-center gap-3">
-                <FaPen className="text-gray-500 group-hover:text-neon-cyan text-xs transition-colors" />
-                <span className="text-gray-300 text-sm group-hover:text-white transition-colors">
+                <FaPen className="text-slate-300 group-hover:text-primary-500 text-xs transition-colors duration-200" />
+                <span className="text-slate-700 text-sm group-hover:text-slate-900 transition-colors duration-200">
                   {topic}
                 </span>
               </div>

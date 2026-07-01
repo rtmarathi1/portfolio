@@ -14,20 +14,18 @@ export default function SectionHeading({ title, subtitle }: SectionHeadingProps)
   return (
     <motion.div
       ref={ref}
-      initial={{ opacity: 0, y: 30 }}
+      initial={{ opacity: 0, y: 20 }}
       animate={inView ? { opacity: 1, y: 0 } : {}}
-      transition={{ duration: 0.6 }}
+      transition={{ duration: 0.5 }}
       className="text-center mb-16"
     >
-      <h2 className="font-cyber text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">
-        <span className="text-neon-cyan neon-text-cyan">&lt;</span>
+      <h2 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
         {title}
-        <span className="text-neon-cyan neon-text-cyan">/&gt;</span>
       </h2>
       {subtitle && (
-        <p className="text-gray-400 text-base max-w-2xl mx-auto">{subtitle}</p>
+        <p className="text-slate-500 text-base max-w-2xl mx-auto">{subtitle}</p>
       )}
-      <div className="mt-4 mx-auto w-24 h-[2px] bg-gradient-to-r from-neon-cyan via-neon-purple to-neon-pink" />
+      <div className="mt-4 mx-auto w-16 h-1 bg-primary-600 rounded-full" />
     </motion.div>
   );
 }

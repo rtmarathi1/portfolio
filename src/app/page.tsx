@@ -1,6 +1,5 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
@@ -13,18 +12,10 @@ import Testimonials from "@/components/Testimonials";
 import Blog from "@/components/Blog";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
-import ScanLine from "@/components/ScanLine";
-
-const ParticleBackground = dynamic(
-  () => import("@/components/ParticleBackground"),
-  { ssr: false }
-);
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen cyber-grid">
-      <ScanLine />
-      <ParticleBackground />
+    <main className="relative min-h-screen bg-white">
       <Navbar />
       <Hero />
       <About />

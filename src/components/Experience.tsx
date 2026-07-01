@@ -35,72 +35,86 @@ export default function Experience() {
   const [ref, inView] = useInView({ triggerOnce: true, threshold: 0.1 });
 
   return (
-    <section id="experience" className="py-24 px-4">
-      <div className="max-w-7xl mx-auto">
+    <section id="experience" className="py-24 px-6 bg-slate-50">
+      <div className="max-w-6xl mx-auto">
         <SectionHeading title="Experience & Education" />
 
-        <div ref={ref} className="grid md:grid-cols-2 gap-12">
-          {/* Experience */}
-          <motion.div
-            initial={{ opacity: 0, x: -40 }}
-            animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.7 }}
-          >
-            <div className="glass rounded-xl p-8 border border-neon-cyan/20">
+        <div ref={ref} className="grid md:grid-cols-2 gap-8">
+          {/* Left Column */}
+          <div className="space-y-6">
+            {/* Experience */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5 }}
+              className="bg-white rounded-xl p-8 shadow-sm"
+            >
               <div className="flex items-center gap-3 mb-6">
-                <FaBriefcase className="text-neon-cyan text-xl" />
-                <h3 className="font-cyber text-xl font-bold text-neon-cyan">
+                <div className="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <FaBriefcase className="text-primary-600" />
+                </div>
+                <h3 className="text-lg font-semibold text-slate-900">
                   Work Experience
                 </h3>
               </div>
 
-              <div className="relative pl-6 border-l border-neon-cyan/30">
-                <div className="absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full bg-neon-cyan shadow-neon-cyan" />
+              <div className="relative pl-6 border-l-2 border-primary-200">
+                <div className="absolute -left-[7px] top-0 w-3 h-3 rounded-full bg-primary-600" />
                 <div className="mb-2">
-                  <span className="text-neon-green text-xs font-mono">
+                  <span className="text-xs font-medium text-primary-600 bg-primary-50 px-2 py-0.5 rounded-full">
                     Present
                   </span>
                 </div>
-                <h4 className="text-white font-bold text-lg">
+                <h4 className="text-slate-900 font-semibold text-base mt-2">
                   Founder & Software Engineer
                 </h4>
-                <p className="text-neon-purple text-sm font-mono mb-3">
+                <p className="text-primary-600 text-sm font-medium mb-3">
                   ThreatNova Security
                 </p>
-                <p className="text-gray-400 text-sm leading-relaxed">
+                <p className="text-slate-500 text-sm leading-relaxed">
                   Designing cybersecurity products, AI software, and enterprise
                   solutions focused on innovation, performance, and digital
                   protection.
                 </p>
               </div>
-            </div>
+            </motion.div>
 
             {/* Education */}
-            <div className="glass rounded-xl p-8 border border-neon-purple/20 mt-6">
-              <div className="flex items-center gap-3 mb-6">
-                <FaGraduationCap className="text-neon-purple text-xl" />
-                <h3 className="font-cyber text-xl font-bold text-neon-purple">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="bg-white rounded-xl p-8 shadow-sm"
+            >
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <FaGraduationCap className="text-primary-600" />
+                </div>
+                <h3 className="text-lg font-semibold text-slate-900">
                   Education
                 </h3>
               </div>
-              <p className="text-white font-bold">Bachelor&apos;s Degree</p>
-              <p className="text-gray-400 text-sm">
+              <p className="text-slate-900 font-medium">Bachelor&apos;s Degree</p>
+              <p className="text-slate-500 text-sm">
                 Computer Science / Information Technology
               </p>
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
 
-          {/* Certifications & Workflow */}
-          <motion.div
-            initial={{ opacity: 0, x: 40 }}
-            animate={inView ? { opacity: 1, x: 0 } : {}}
-            transition={{ duration: 0.7, delay: 0.2 }}
-          >
+          {/* Right Column */}
+          <div className="space-y-6">
             {/* Certifications */}
-            <div className="glass rounded-xl p-8 border border-neon-green/20 mb-6">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5, delay: 0.15 }}
+              className="bg-white rounded-xl p-8 shadow-sm"
+            >
               <div className="flex items-center gap-3 mb-6">
-                <FaCertificate className="text-neon-green text-xl" />
-                <h3 className="font-cyber text-xl font-bold text-neon-green">
+                <div className="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <FaCertificate className="text-primary-600" />
+                </div>
+                <h3 className="text-lg font-semibold text-slate-900">
                   Certifications
                 </h3>
               </div>
@@ -108,36 +122,43 @@ export default function Experience() {
                 {certifications.map((cert) => (
                   <span
                     key={cert}
-                    className="px-3 py-1.5 text-xs rounded-md bg-neon-green/10 text-neon-green border border-neon-green/30"
+                    className="px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-100 text-slate-700"
                   >
                     {cert}
                   </span>
                 ))}
               </div>
-            </div>
+            </motion.div>
 
             {/* Workflow */}
-            <div className="glass rounded-xl p-8 border border-neon-pink/20">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="bg-white rounded-xl p-8 shadow-sm"
+            >
               <div className="flex items-center gap-3 mb-6">
-                <FaCogs className="text-neon-pink text-xl" />
-                <h3 className="font-cyber text-xl font-bold text-neon-pink">
+                <div className="w-10 h-10 rounded-lg bg-primary-50 flex items-center justify-center">
+                  <FaCogs className="text-primary-600" />
+                </div>
+                <h3 className="text-lg font-semibold text-slate-900">
                   Development Workflow
                 </h3>
               </div>
               <div className="flex flex-wrap gap-2">
                 {workflowSteps.map((step, i) => (
                   <div key={step} className="flex items-center gap-2">
-                    <span className="px-3 py-1.5 text-xs rounded-md bg-neon-pink/10 text-neon-pink border border-neon-pink/30">
+                    <span className="px-3 py-1.5 text-xs font-medium rounded-lg bg-primary-50 text-primary-700">
                       {step}
                     </span>
                     {i < workflowSteps.length - 1 && (
-                      <span className="text-neon-pink/50 text-xs">&rarr;</span>
+                      <span className="text-slate-300 text-xs">&rarr;</span>
                     )}
                   </div>
                 ))}
               </div>
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
         </div>
       </div>
     </section>
