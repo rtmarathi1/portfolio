@@ -9,26 +9,26 @@ const contactInfo = [
   {
     icon: FaEnvelope,
     label: "Email",
-    value: "your@email.com",
-    href: "mailto:your@email.com",
+    value: "rushikesh.pvt03@gmail.com",
+    href: "mailto:rushikesh.pvt03@gmail.com",
   },
   {
     icon: FaGithub,
     label: "GitHub",
-    value: "github.com/yourusername",
-    href: "https://github.com/yourusername",
+    value: "github.com/rushikesh0803",
+    href: "https://github.com/rushikesh0803",
   },
   {
     icon: FaLinkedin,
     label: "LinkedIn",
-    value: "linkedin.com/in/yourusername",
-    href: "https://linkedin.com/in/yourusername",
+    value: "linkedin.com/in/rushikeshtalekar96",
+    href: "https://linkedin.com/in/rushikeshtalekar96",
   },
   {
     icon: FaGlobe,
     label: "Portfolio",
-    value: "yourdomain.com",
-    href: "https://yourdomain.com",
+    value: "rushikeshtalekar.dev",
+    href: "https://rushikeshtalekar.dev",
   },
 ];
 

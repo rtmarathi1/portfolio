@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 import SectionHeading from "./SectionHeading";
-import { FaShieldAlt, FaChartLine, FaGlobe, FaDesktop, FaRobot } from "react-icons/fa";
+import { FaShieldAlt, FaChartLine, FaGlobe, FaDesktop, FaRobot, FaChalkboard, FaMicrochip, FaUserGraduate } from "react-icons/fa";
 
 const projects = [
   {
@@ -87,6 +87,48 @@ const projects = [
       "Workflow Builder",
     ],
     tech: "Python \u2022 React \u2022 OpenAI API \u2022 LangChain",
+  },
+  {
+    icon: FaChalkboard,
+    title: "Collaborative Whiteboard",
+    subtitle: "Real-time Multi-user Web Application",
+    features: [
+      "Real-time Collaboration",
+      "Interactive UI",
+      "Performance Optimization",
+      "Scalable Architecture",
+      "Accessible Design",
+      "Multi-user Support",
+    ],
+    tech: "HTML \u2022 CSS \u2022 JavaScript \u2022 WebSocket",
+  },
+  {
+    icon: FaMicrochip,
+    title: "PCB Management Portal",
+    subtitle: "PCB Lifecycle Management System",
+    features: [
+      "Manufacturing Tracking",
+      "Inventory Management",
+      "Workflow Management",
+      "Responsive Dashboard",
+      "Storage Monitoring",
+      "Lifecycle Tracking",
+    ],
+    tech: "HTML \u2022 CSS \u2022 JavaScript \u2022 System Design",
+  },
+  {
+    icon: FaUserGraduate,
+    title: "Scholarship Portal",
+    subtitle: "Centralized Application Tracking System",
+    features: [
+      "Eligibility Management",
+      "Status Tracking",
+      "Intuitive UI",
+      "Student Dashboard",
+      "Admin Panel",
+      "Application Workflow",
+    ],
+    tech: "HTML \u2022 CSS \u2022 JavaScript",
   },
 ];
 

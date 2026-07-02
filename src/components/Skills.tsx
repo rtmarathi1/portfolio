@@ -12,6 +12,7 @@ import {
   FaShieldAlt,
   FaRobot,
   FaDocker,
+  FaSitemap,
 } from "react-icons/fa";
 
 const skillCategories = [
@@ -54,6 +55,7 @@ const skillCategories = [
       "VirusTotal Integration",
       "Network Security",
       "Threat Hunting",
+      "Web Security",
     ],
   },
   {
@@ -73,6 +75,11 @@ const skillCategories = [
     icon: FaDocker,
     title: "DevOps",
     skills: ["Docker", "Git", "GitHub", "Linux", "CI/CD", "Nginx", "Cloud Deployment"],
+  },
+  {
+    icon: FaSitemap,
+    title: "Core CS",
+    skills: ["Data Structures & Algorithms", "System Design", "Cybersecurity & Web Security"],
   },
 ];
 

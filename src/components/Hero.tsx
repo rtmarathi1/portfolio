@@ -79,7 +79,7 @@ export default function Hero() {
           className="flex justify-center gap-5"
         >
           <a
-            href="https://github.com/yourusername"
+            href="https://github.com/rushikesh0803"
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-primary-600 text-xl transition-colors duration-200"
@@ -87,7 +87,7 @@ export default function Hero() {
             <FaGithub />
           </a>
           <a
-            href="https://linkedin.com/in/yourusername"
+            href="https://linkedin.com/in/rushikeshtalekar96"
             target="_blank"
             rel="noopener noreferrer"
             className="text-slate-400 hover:text-primary-600 text-xl transition-colors duration-200"
